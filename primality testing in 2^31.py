@@ -1,3 +1,4 @@
+#creating a list of prime numbers within [2,50000]
 n=50000
 i=5
 a=[2,3]
@@ -13,11 +14,13 @@ while i<=n:
     if flag:
         a.append(i)
     i+=2
+#this preparation uses 30ms on Raptor Lake machine.
 
+#testing each input(no larger than 2,500,000,000)
 count = int(input())
 for i in range(count):
     temp = int(input())
-    if temp < 2:
+    if temp < 2:            # 1 is not a prime number.
             print("No")
             continue
     flag = True
